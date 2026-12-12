@@ -1,0 +1,31 @@
+{
+  "name": "itsfaf",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"node server.ts\" \"vite --host 0.0.0.0\"",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server.ts",
+    "test": "node --test tests/*.test.ts",
+    "test:ui": "npm run build && node --test tests/browser.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@types/node": "^24.19.5",
+    "@types/three": "^0.187.0",
+    "@types/ws": "^8.18.2",
+    "concurrently": "^10.1.0",
+    "playwright-core": "^1.66.0",
+    "three": "^0.187.0",
+    "typescript": "~6.0",
+    "vite": "^8.4.2"
+  }
+}
